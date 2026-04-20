@@ -2,6 +2,7 @@
 
 An interactive **Power BI dashboard** designed to analyze sales performance, customer distribution, and operational metrics to support data-driven business decisions.
 
+!["dashbord"](p1.png)
 ---
 
 ## 📌 Project Overview
