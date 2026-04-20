@@ -17,7 +17,7 @@ The dashboard provides a clear view of:
 ---
 
 ## 📂 Data Model
-
+!["Data Modling"](p2.png)
 The project follows a **star schema model**:
 
 - **Fact Table:**
